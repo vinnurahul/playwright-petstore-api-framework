@@ -14,7 +14,7 @@ test.describe("Update User API", { tag: ['@api'] }, () =>
         expect(createresponse.statusText()).toBe('OK')
         
         const updatedUser = userData.updateUser
-        const updateresponse = await updateUserService.updateUser(updatedUser.username)
+        const updateresponse = await updateUserService.updateUser(newUser.username, updatedUser)
         expect(updateresponse.status()).toBe(200)
         expect(updateresponse.statusText()).toBe('OK')
 
@@ -26,3 +26,4 @@ test.describe("Update User API", { tag: ['@api'] }, () =>
         expect(responseBody.username).toBe(updatedUser.username)
     });
 });
+

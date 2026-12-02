@@ -1,0 +1,3 @@
+****POST user****
+****PUT user/damera{{$timestamp}}****
+****GET user/updatedUsername****

@@ -8,7 +8,8 @@ export class UpdateUserService extends BaseService {
     async updateUser(userName, userData) {
         return await this.put(`user/${userName}`, userData,
             {
-                'accept': 'application/json'
+                'accept': 'application/json',
+                'Content-Type': 'application/json'
             });
     }   
 }
